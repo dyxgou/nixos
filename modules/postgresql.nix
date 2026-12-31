@@ -1,10 +1,8 @@
 { lib, ... }:
 
 {
-  users.groups.platform_app = { };
-  users.users.platform_app = {
+  users.users.app = {
     isSystemUser = true;
-    group = "platform_app";
   };
 
   services.postgresql = {
@@ -18,7 +16,7 @@
     ensureDatabases = [ "platform" ];
     ensureUsers = [
       {
-        name = "platform_app";
+        name = "app";
         ensureClauses.login = true;
       }
     ];
@@ -26,7 +24,7 @@
     # Peer authentication checks the Linux user of the connecting process.
     authentication = lib.mkForce ''
       local all      postgres     peer
-      local platform platform_app peer
+      local platform app          peer
     '';
   };
 }
