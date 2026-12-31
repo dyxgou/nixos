@@ -17,6 +17,11 @@
     ./modules/postgresql.nix
   ];
 
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
+
   networking.hostName = "platform";
   networking.networkmanager.enable = true;
   time.timeZone = "America/Bogota";
