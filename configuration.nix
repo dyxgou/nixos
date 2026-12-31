@@ -14,6 +14,7 @@
   imports = [
     ./hardware-configuration.nix
     ./modules/limine
+    ./modules/postgresql.nix
   ];
 
   networking.hostName = "platform";
