@@ -11,7 +11,7 @@
     enable = true;
     enableTCPIP = false;
     settings = {
-      listen_addresses = "";
+      listen_addresses = lib.mkForce "";
       unix_socket_directories = "/run/postgresql";
     };
 
