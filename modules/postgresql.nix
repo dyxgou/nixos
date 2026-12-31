@@ -1,8 +1,10 @@
 { lib, ... }:
 
 {
+  users.groups.app = {}
   users.users.app = {
     isSystemUser = true;
+    group = "app"
   };
 
   services.postgresql = {
