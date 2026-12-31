@@ -1,7 +1,7 @@
 {
   boot.loader.limine = {
     enable = true;
-    configurationLimit = 5;
+    maxGenerations = 3;
     style.wallpapers = [ ./limine-splash.png ];
   };
 }
